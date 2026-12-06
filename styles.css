@@ -1151,9 +1151,9 @@ section:not(.hero):not(.footprint) {
 
   .hero::after {
     background-position: 70% center;
-    -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 62%);
-    mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 62%);
-    opacity: 0.35;
+    -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 25%);
+    mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 25%);
+    opacity: 0.4;
   }
 
   section:not(.hero):not(.footprint) {
