@@ -1017,49 +1017,6 @@ section:not(.hero):not(.footprint) {
    Teaching
    ===================================================== */
 
-.teaching {
-  position: relative;
-  overflow: hidden;
-}
-
-.teaching::after {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 560px;
-  background-image: url("assets/photo/teaching-group.jpg");
-  background-repeat: no-repeat;
-  background-size: auto 180%;
-  background-position: 28% 100%;
-  filter: grayscale(1);
-  opacity: 0.5;
-  z-index: 0;
-}
-
-.teaching::before {
-  content: "";
-  position: absolute;
-  top: -120px;
-  right: -16%;
-  width: 50vw;
-  height: 50vw;
-  max-width: 700px;
-  max-height: 700px;
-  border-radius: 50%;
-  background: var(--accent);
-  opacity: 0.16;
-  z-index: 1;
-}
-
-.teaching > .section-head,
-.teaching > .teaching__quote,
-.teaching > .teaching__grid {
-  position: relative;
-  z-index: 2;
-}
-
 .teaching__quote {
   display: block;
   font-size: clamp(26px, 4vw, 40px);
@@ -1071,15 +1028,6 @@ section:not(.hero):not(.footprint) {
   position: relative;
   padding-left: 28px;
   border-left: 3px solid var(--accent);
-}
-
-.teaching__quote::before {
-  content: "";
-  position: absolute;
-  inset: -24px -10vw -24px -40px;
-  background: linear-gradient(to right, #fff 0%, #fff 58%, rgba(255, 255, 255, 0) 100%);
-  z-index: -1;
-  pointer-events: none;
 }
 
 .teaching__grid {
@@ -1260,20 +1208,6 @@ section:not(.hero):not(.footprint) {
 
   .floatnav__links a {
     font-size: 13px;
-  }
-
-  .research::after {
-    background-position: 30% 50%;
-  }
-
-  .teaching::after {
-    height: 320px;
-    background-size: auto 170%;
-    background-position: 15% 90%;
-  }
-
-  .teaching::before {
-    top: -80px;
   }
 
   .hero {
