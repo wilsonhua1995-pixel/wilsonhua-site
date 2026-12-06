@@ -222,6 +222,14 @@ h1, h2, h3, h4, p, blockquote {
   padding: 14px 18px;
   border-radius: 100px;
   box-shadow: 0 8px 20px rgba(10, 10, 9, 0.2);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s var(--ease);
+}
+
+.mobile-cv-btn.is-visible {
+  opacity: 1;
+  pointer-events: auto;
 }
 
 /* =====================================================

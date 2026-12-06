@@ -2,6 +2,7 @@
   "use strict";
 
   var floatnav = document.getElementById("floatnav");
+  var mobileCvBtn = document.querySelector(".mobile-cv-btn");
 
   /* ---------- Scroll reveal animations ---------- */
   var revealEls = document.querySelectorAll(".reveal");
@@ -63,8 +64,9 @@
   /* ---------- Floating nav: reveal once scrolling starts ---------- */
   var floatnavRevealPx = 24;
   var updateFloatnavVisibility = function () {
-    if (!floatnav) return;
-    floatnav.classList.toggle("is-visible", window.scrollY > floatnavRevealPx);
+    var pastReveal = window.scrollY > floatnavRevealPx;
+    if (floatnav) floatnav.classList.toggle("is-visible", pastReveal);
+    if (mobileCvBtn) mobileCvBtn.classList.toggle("is-visible", pastReveal);
   };
 
   /* ---------- Person photo: travels from the hero into the floating nav ---------- */
