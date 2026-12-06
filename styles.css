@@ -832,15 +832,19 @@ section:not(.hero):not(.footprint) {
 
 .research-card:hover .research-card__face--front,
 .research-card:focus-within .research-card__face--front,
+.research-card.is-flipped .research-card__face--front,
 .teaching-card:hover .teaching-card__face--front,
-.teaching-card:focus-within .teaching-card__face--front {
+.teaching-card:focus-within .teaching-card__face--front,
+.teaching-card.is-flipped .teaching-card__face--front {
   transform: translateY(-100%);
 }
 
 .research-card:hover .research-card__face--back,
 .research-card:focus-within .research-card__face--back,
+.research-card.is-flipped .research-card__face--back,
 .teaching-card:hover .teaching-card__face--back,
-.teaching-card:focus-within .teaching-card__face--back {
+.teaching-card:focus-within .teaching-card__face--back,
+.teaching-card.is-flipped .teaching-card__face--back {
   transform: translateY(0);
 }
 

@@ -23,6 +23,21 @@
     });
   }
 
+  /* ---------- Flip cards: tap to flip on touch devices (hover doesn't apply) ---------- */
+  var flipCards = document.querySelectorAll(".research-card, .teaching-card");
+  if (flipCards.length && !window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+    flipCards.forEach(function (card) {
+      card.addEventListener("click", function (e) {
+        if (e.target.closest("a, button")) return;
+        var wasFlipped = card.classList.contains("is-flipped");
+        flipCards.forEach(function (c) {
+          c.classList.remove("is-flipped");
+        });
+        card.classList.toggle("is-flipped", !wasFlipped);
+      });
+    });
+  }
+
   /* ---------- Active link highlighting ---------- */
   var sections = document.querySelectorAll("main > section[id], footer[id]");
   var navLinks = document.querySelectorAll("[data-section]");
