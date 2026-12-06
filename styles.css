@@ -328,9 +328,9 @@ main {
   inset: 0;
   background: url("assets/photo/hackathon-group.jpg") 75% center/cover no-repeat;
   filter: grayscale(1);
-  -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 38%);
-  mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 38%);
-  opacity: 0.45;
+  -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 80%);
+  mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 80%);
+  opacity: 0.4;
   z-index: 0;
 }
 
@@ -353,6 +353,20 @@ main {
   max-width: 900px;
   position: relative;
   z-index: 2;
+}
+
+@media (min-width: 769px) {
+  .hero__inner::before {
+    content: "";
+    position: absolute;
+    top: -40px;
+    bottom: -40px;
+    left: -8vw;
+    right: -40px;
+    background: linear-gradient(to right, #fff 0%, #fff 72%, rgba(255, 255, 255, 0) 100%);
+    z-index: -1;
+    pointer-events: none;
+  }
 }
 
 .hero__top {
