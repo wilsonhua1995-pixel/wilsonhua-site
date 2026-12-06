@@ -404,7 +404,7 @@ main {
 
 .hero__subline {
   font-size: clamp(17px, 2vw, 20px);
-  color: var(--text-secondary);
+  color: var(--text);
   max-width: 620px;
   margin-bottom: 44px;
 }
@@ -1150,9 +1150,9 @@ section:not(.hero):not(.footprint) {
 
   .hero::after {
     background-position: 70% center;
-    -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 95%);
-    mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 95%);
-    opacity: 0.6;
+    -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 62%);
+    mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 62%);
+    opacity: 0.5;
   }
 
   section:not(.hero):not(.footprint) {
