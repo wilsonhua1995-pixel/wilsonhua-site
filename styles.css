@@ -326,11 +326,11 @@ main {
   content: "";
   position: absolute;
   inset: 0;
-  background: url("assets/photo/hackathon-group.jpg") center/cover no-repeat;
+  background: url("assets/photo/hackathon-group.jpg") 75% center/cover no-repeat;
   filter: grayscale(1);
-  -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 60%);
-  mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 60%);
-  opacity: 0.35;
+  -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 80%);
+  mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 80%);
+  opacity: 0.55;
   z-index: 0;
 }
 
@@ -1146,6 +1146,13 @@ section:not(.hero):not(.footprint) {
   .hero__avatar-slot {
     width: 96px;
     height: 96px;
+  }
+
+  .hero::after {
+    background-position: 70% center;
+    -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 95%);
+    mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 95%);
+    opacity: 0.6;
   }
 
   section:not(.hero):not(.footprint) {
