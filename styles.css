@@ -680,56 +680,10 @@ main {
    Shared section layout
    ===================================================== */
 
-.research {
-  position: relative;
-  overflow: hidden;
-}
-
-.research::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: url("assets/photo/research-group.jpg") center 30%/cover no-repeat;
-  filter: grayscale(1);
-  opacity: 0.35;
-  z-index: 0;
-}
-
-.research::before {
-  content: "";
-  position: absolute;
-  bottom: -24%;
-  left: -14%;
-  width: 46vw;
-  height: 46vw;
-  max-width: 620px;
-  max-height: 620px;
-  border-radius: 50%;
-  background: var(--accent);
-  opacity: 0.16;
-  z-index: 1;
-}
-
-.research > .section-head,
-.research > .research__grid {
-  position: relative;
-  z-index: 2;
-}
-
 .section-head {
   max-width: 720px;
   margin: 0 auto 56px;
   text-align: center;
-  position: relative;
-}
-
-.section-head::before {
-  content: "";
-  position: absolute;
-  inset: -32px -10vw;
-  background: radial-gradient(ellipse at center, #fff 52%, rgba(255, 255, 255, 0) 100%);
-  z-index: -1;
-  pointer-events: none;
 }
 
 .section-head__num {
