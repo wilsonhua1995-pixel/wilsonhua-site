@@ -332,9 +332,9 @@ main {
   max-width: 820px;
   max-height: 820px;
   border-radius: 50%;
-  background: var(--accent) url("assets/photo/hackathon-group.jpg") center/cover no-repeat;
+  background: #ffffff url("assets/photo/hackathon-group.jpg") center/cover no-repeat;
   background-blend-mode: luminosity;
-  opacity: 0.2;
+  opacity: 0.1;
   z-index: 0;
 }
 
