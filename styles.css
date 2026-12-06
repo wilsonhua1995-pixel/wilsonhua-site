@@ -1133,6 +1133,23 @@ section:not(.hero):not(.footprint) {
 }
 
 @media (max-width: 768px) {
+  .floatnav {
+    padding: 0 16px;
+    gap: 12px;
+  }
+
+  .floatnav__name {
+    display: none;
+  }
+
+  .floatnav__links {
+    gap: 14px;
+  }
+
+  .floatnav__links a {
+    font-size: 13px;
+  }
+
   .hero {
     min-height: 92vh;
     padding: 64px 6vw 80px;
