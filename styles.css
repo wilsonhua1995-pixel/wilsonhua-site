@@ -327,7 +327,10 @@ main {
   position: absolute;
   inset: 0;
   background: url("assets/photo/hackathon-group.jpg") center/cover no-repeat;
-  opacity: 0.08;
+  filter: grayscale(1);
+  -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 60%);
+  mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 60%);
+  opacity: 0.35;
   z-index: 0;
 }
 
