@@ -330,7 +330,7 @@ main {
   filter: grayscale(1);
   -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 80%);
   mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 80%);
-  opacity: 0.55;
+  opacity: 0.4;
   z-index: 0;
 }
 
@@ -400,11 +400,12 @@ main {
   font-weight: 800;
   letter-spacing: -0.02em;
   line-height: 1.05;
+  color: #000;
 }
 
 .hero__subline {
   font-size: clamp(17px, 2vw, 20px);
-  color: var(--text);
+  color: #000;
   max-width: 620px;
   margin-bottom: 44px;
 }
@@ -1152,7 +1153,7 @@ section:not(.hero):not(.footprint) {
     background-position: 70% center;
     -webkit-mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 62%);
     mask-image: linear-gradient(to left, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 62%);
-    opacity: 0.5;
+    opacity: 0.35;
   }
 
   section:not(.hero):not(.footprint) {
