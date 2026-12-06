@@ -336,7 +336,7 @@ main {
 
 .hero__top {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 36px;
   margin-bottom: 44px;
 }
