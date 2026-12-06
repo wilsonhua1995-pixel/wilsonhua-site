@@ -133,6 +133,10 @@
 
       var enablePhotoFloat = function () {
         if (isFloating) return;
+        // .hero__inner has its own z-index, which traps this element's
+        // z-index inside it — so once floating, re-home it on <body> so it
+        // can actually paint above the floating nav instead of behind it.
+        document.body.appendChild(personPhoto);
         personPhoto.classList.add("is-floating");
         isFloating = true;
       };
@@ -142,6 +146,7 @@
         personPhoto.style.transform = "";
         personPhoto.style.width = "";
         personPhoto.style.height = "";
+        heroAvatarSlot.appendChild(personPhoto);
         isFloating = false;
       };
 
